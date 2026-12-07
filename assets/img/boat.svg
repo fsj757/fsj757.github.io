@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="月下扁舟，江湖夜雨">
+  <defs>
+    <linearGradient id="rsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8e4d7"/>
+      <stop offset=".55" stop-color="#dcd8c9"/>
+      <stop offset="1" stop-color="#c6c7b7"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#aab2a4"/>
+      <stop offset="1" stop-color="#7f8b7e"/>
+    </linearGradient>
+    <radialGradient id="rmoon" cx=".4" cy=".4" r=".6">
+      <stop offset="0" stop-color="#fbf7e8"/>
+      <stop offset="1" stop-color="#e9e2cd"/>
+    </radialGradient>
+    <filter id="rglow"><feGaussianBlur stdDeviation="12"/></filter>
+    <filter id="rsoft"><feGaussianBlur stdDeviation="4"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#rsky)"/>
+  <circle cx="566" cy="132" r="76" fill="#f4eedb" opacity=".55" filter="url(#rglow)"/>
+  <circle cx="566" cy="132" r="54" fill="url(#rmoon)"/>
+
+  <g fill="none" stroke="#6e7468" stroke-width="1.4" opacity=".4">
+    <path d="M82 104 C120 84 158 84 196 104 C158 116 120 116 82 104 Z"/>
+    <path d="M238 148 C266 134 294 134 322 148 C294 158 266 158 238 148 Z"/>
+    <path d="M94 186 C118 174 142 174 166 186 C142 194 118 194 94 186 Z"/>
+  </g>
+
+  <path d="M0 280 C70 236 130 250 190 276 C258 306 314 266 380 250 C466 228 528 278 610 268 C680 260 748 286 800 268 L800 360 L0 360 Z" fill="#5f6c60" opacity=".27"/>
+  <path d="M0 318 C90 288 162 300 236 326 C310 352 382 320 462 312 C550 302 618 338 706 326 C744 320 776 324 800 332 L800 380 L0 380 Z" fill="#4a574d" opacity=".3"/>
+  <g filter="url(#rsoft)" opacity=".65">
+    <ellipse cx="260" cy="322" rx="240" ry="18" fill="#ece9db"/>
+    <ellipse cx="620" cy="300" rx="190" ry="14" fill="#ece9db"/>
+  </g>
+
+  <path d="M0 356 L800 356 L800 500 L0 500 Z" fill="url(#water)" opacity=".9"/>
+  <path d="M0 356 L800 356" stroke="#4c574e" stroke-width="1" opacity=".45"/>
+  <g fill="none" stroke="#e9e5d6" stroke-linecap="round" opacity=".4">
+    <path d="M70 392 q30 -7 60 0 t60 0" stroke-width="1.4"/>
+    <path d="M280 420 q28 -6 56 0 t56 0" stroke-width="1.2"/>
+    <path d="M540 386 q34 -7 68 0 t68 0" stroke-width="1.4"/>
+    <path d="M160 456 q26 -5 52 0 t52 0" stroke-width="1.1"/>
+    <path d="M610 452 q24 -5 48 0 t48 0" stroke-width="1.1"/>
+  </g>
+  <g fill="none" stroke="#f4f0e3" stroke-width="2" opacity=".35">
+    <path d="M500 376 q36 -8 72 0"/>
+    <path d="M470 390 q54 -10 108 0"/>
+    <path d="M520 404 q30 -6 60 0"/>
+  </g>
+
+  <!-- boat -->
+  <g transform="translate(336 348)">
+    <path d="M-58 26 C-38 44 44 44 66 24 C44 34 -36 34 -58 26 Z" fill="#2c332b"/>
+    <path d="M-52 24 C-34 36 40 36 60 22 L52 18 C30 28 -26 28 -46 18 Z" fill="#4a4538"/>
+    <path d="M-6 20 L-6 -22" stroke="#2c332b" stroke-width="3"/>
+    <path d="M-6 -22 C18 -16 30 -2 30 12 L-6 12 Z" fill="#d9d0ba" opacity=".8" stroke="#4a4437" stroke-width="1.6"/>
+    <path d="M-6 -22 C-24 -14 -32 0 -32 12 L-6 12 Z" fill="#c4b99f" opacity=".7" stroke="#4a4437" stroke-width="1.4"/>
+    <g transform="translate(20 -4)">
+      <path d="M-7 10 L0 -14 L7 10 Z" fill="#3b4238"/>
+      <path d="M-11 10 L0 2 L11 10 Z" fill="#3b4238"/>
+      <circle cy="-17" r="5" fill="#4d4536"/>
+    </g>
+    <path d="M-6 12 L-18 30" stroke="#2c332b" stroke-width="1.4" opacity=".5"/>
+  </g>
+
+  <!-- reeds -->
+  <g stroke="#4a554a" fill="none" stroke-linecap="round">
+    <path d="M50 500 C58 438 52 396 36 362" stroke-width="3"/>
+    <path d="M74 500 C82 450 92 416 112 390" stroke-width="2.4"/>
+    <path d="M28 500 C30 464 22 430 10 408" stroke-width="2"/>
+    <path d="M112 500 C116 462 128 436 146 418" stroke-width="1.8"/>
+    <path d="M700 500 C694 456 702 424 720 398" stroke-width="2.4"/>
+    <path d="M730 500 C736 462 750 438 770 424" stroke-width="1.8"/>
+  </g>
+  <g fill="#4a554a" opacity=".7">
+    <path d="M36 362 C24 352 12 356 6 366 C20 376 32 372 36 362 Z"/>
+    <path d="M112 390 C124 380 138 382 144 392 C130 402 118 398 112 390 Z"/>
+    <path d="M10 408 C-2 402 -12 408 -16 418 C-4 426 6 420 10 408 Z"/>
+    <path d="M146 418 C158 410 170 414 174 424 C162 432 152 428 146 418 Z"/>
+    <path d="M720 398 C732 390 744 392 750 402 C738 410 726 408 720 398 Z"/>
+    <path d="M770 424 C782 418 792 422 796 432 C784 438 774 434 770 424 Z"/>
+  </g>
+
+  <g transform="translate(86 402)">
+    <rect width="32" height="32" fill="#9d3b2f" opacity=".9"/>
+    <path d="M7 8 h18 M7 14 h18 M7 20 h11 M7 26 h18" stroke="#f2ead9" stroke-width="2.2" fill="none"/>
+  </g>
+</svg>

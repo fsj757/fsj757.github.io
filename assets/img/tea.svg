@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="一壶清茶，半室茶烟">
+  <defs>
+    <linearGradient id="tea-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f1eadb"/>
+      <stop offset="1" stop-color="#e3dac6"/>
+    </linearGradient>
+    <radialGradient id="tea-wash" cx=".5" cy=".45" r=".55">
+      <stop offset="0" stop-color="#9aab9b" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#9aab9b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="celadon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a8b6a8"/>
+      <stop offset=".55" stop-color="#8fa294"/>
+      <stop offset="1" stop-color="#6f8578"/>
+    </linearGradient>
+    <linearGradient id="cupg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c7d0c4"/>
+      <stop offset="1" stop-color="#8fa093"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#tea-bg)"/>
+  <ellipse cx="400" cy="260" rx="300" ry="210" fill="url(#tea-wash)"/>
+  <circle cx="400" cy="252" r="172" fill="none" stroke="#6f7d6e" stroke-width="1" opacity=".18"/>
+
+  <!-- hanging branch -->
+  <g stroke="#3f4a40" fill="none" stroke-linecap="round">
+    <path d="M84 48 C150 80 196 120 214 178" stroke-width="5"/>
+    <path d="M142 82 C126 104 120 128 124 150" stroke-width="2.4"/>
+    <path d="M184 122 C208 112 228 116 242 128" stroke-width="2.4"/>
+    <path d="M202 160 C182 176 174 198 176 216" stroke-width="2"/>
+  </g>
+  <g fill="#4d5b4e">
+    <path d="M124 150 C108 140 90 144 80 158 C96 170 114 166 124 150 Z"/>
+    <path d="M242 128 C258 114 276 116 288 128 C272 142 254 140 242 128 Z"/>
+    <path d="M176 216 C160 210 146 218 140 230 C156 238 170 230 176 216 Z"/>
+    <path d="M214 178 C230 166 248 170 256 182 C240 194 224 190 214 178 Z"/>
+  </g>
+  <g fill="#a85341" opacity=".85">
+    <circle cx="112" cy="128" r="4"/><circle cx="118" cy="118" r="3"/>
+    <circle cx="252" cy="150" r="3.4"/><circle cx="262" cy="144" r="2.6"/>
+    <circle cx="192" cy="238" r="3"/>
+  </g>
+
+  <!-- table -->
+  <path d="M0 388 L800 388 L800 500 L0 500 Z" fill="#d8cdb8"/>
+  <path d="M0 388 L800 388" stroke="#4b463b" stroke-width="2" opacity=".5"/>
+  <path d="M36 414 L764 414" stroke="#4b463b" stroke-width="1" opacity=".16"/>
+
+  <!-- shadows -->
+  <ellipse cx="352" cy="374" rx="156" ry="16" fill="#4a4539" opacity=".16"/>
+  <ellipse cx="552" cy="378" rx="86" ry="10" fill="#4a4539" opacity=".14"/>
+
+  <!-- teapot -->
+  <g>
+    <path d="M262 292 C230 280 214 256 216 232 C238 238 252 252 262 268" fill="url(#celadon)" stroke="#39433b" stroke-width="3"/>
+    <path d="M438 276 C484 262 508 286 502 318 C496 348 470 362 440 346" fill="none" stroke="#39433b" stroke-width="11" stroke-linecap="round"/>
+    <path d="M438 276 C484 262 508 286 502 318 C496 348 470 362 440 346" fill="none" stroke="#87998b" stroke-width="6" stroke-linecap="round"/>
+    <path d="M250 290 C252 332 286 358 350 358 C414 358 448 332 450 290 C450 248 414 226 350 226 C286 226 250 248 250 290 Z" fill="url(#celadon)" stroke="#39433b" stroke-width="3"/>
+    <ellipse cx="350" cy="238" rx="65" ry="15" fill="#b6c3b6" stroke="#39433b" stroke-width="2.4"/>
+    <path d="M300 236 C318 226 382 226 400 236" fill="none" stroke="#f0e9d8" stroke-width="2" opacity=".5"/>
+    <ellipse cx="350" cy="222" rx="17" ry="7" fill="#7e9284" stroke="#39433b" stroke-width="2"/>
+    <circle cx="350" cy="211" r="7" fill="#6f8578" stroke="#39433b" stroke-width="2"/>
+    <path d="M274 268 C274 296 290 320 316 332" fill="none" stroke="#e6eee3" stroke-width="8" opacity=".22" stroke-linecap="round"/>
+    <path d="M268 294 C262 302 260 314 264 324" fill="none" stroke="#39433b" stroke-width="2" opacity=".5"/>
+  </g>
+
+  <!-- steam from pot -->
+  <g fill="none" stroke="#7d8a7c" stroke-width="2" opacity=".45" stroke-linecap="round">
+    <path d="M336 196 C326 178 340 166 332 148 C326 136 334 126 342 118"/>
+    <path d="M360 196 C352 176 368 166 360 146 C354 132 364 120 370 110"/>
+    <path d="M384 200 C378 184 390 174 384 158"/>
+  </g>
+
+  <!-- cup and saucer -->
+  <g>
+    <ellipse cx="552" cy="366" rx="72" ry="13" fill="#d3c8b2" stroke="#5a5548" stroke-width="2"/>
+    <path d="M508 324 C508 352 522 364 552 364 C582 364 596 352 596 324 Z" fill="url(#cupg)" stroke="#39433b" stroke-width="2.6"/>
+    <ellipse cx="552" cy="324" rx="44" ry="10" fill="#6f8377" stroke="#39433b" stroke-width="2"/>
+    <ellipse cx="552" cy="324" rx="34" ry="6" fill="#a97a3f" opacity=".7"/>
+    <path d="M596 330 C610 330 614 342 606 350 C600 356 592 354 588 350" fill="none" stroke="#39433b" stroke-width="4"/>
+    <path d="M516 334 C518 346 526 354 540 358" fill="none" stroke="#f0f5ee" stroke-width="4" opacity=".3"/>
+    <g fill="none" stroke="#7d8a7c" stroke-width="1.8" opacity=".4" stroke-linecap="round">
+      <path d="M540 304 C532 290 544 282 538 268"/>
+      <path d="M560 302 C554 288 566 278 560 264"/>
+      <path d="M580 306 C574 294 584 286 580 274"/>
+    </g>
+  </g>
+
+  <!-- small book -->
+  <g transform="translate(108 342) rotate(-4)">
+    <rect width="104" height="38" fill="#e8dfcc" stroke="#5c5547" stroke-width="2"/>
+    <path d="M8 9 H96 M8 17 H86 M8 25 H92" stroke="#8c8574" stroke-width="1.4" opacity=".6"/>
+    <path d="M0 4 H104" stroke="#9d3b2f" stroke-width="3" opacity=".55"/>
+  </g>
+
+  <g transform="translate(696 420)">
+    <rect width="32" height="32" fill="#9d3b2f" opacity=".9"/>
+    <path d="M7 9 h18 M7 15 h18 M7 21 h11 M7 27 h18" stroke="#f2ead9" stroke-width="2.2" fill="none"/>
+  </g>
+</svg>

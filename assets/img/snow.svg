@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="雪夜梅花，冷月疏影">
+  <defs>
+    <linearGradient id="snowsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e4e6df"/>
+      <stop offset=".65" stop-color="#d9dcd3"/>
+      <stop offset="1" stop-color="#c9cec3"/>
+    </linearGradient>
+    <radialGradient id="moon" cx=".42" cy=".4" r=".6">
+      <stop offset="0" stop-color="#faf7ea"/>
+      <stop offset=".8" stop-color="#efe9d7"/>
+      <stop offset="1" stop-color="#e2dcc9"/>
+    </radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="10"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#snowsky)"/>
+  <circle cx="222" cy="142" r="82" fill="#f4eeda" opacity=".5" filter="url(#glow)"/>
+  <circle cx="222" cy="142" r="58" fill="url(#moon)"/>
+
+  <path d="M0 330 C90 292 160 302 224 328 C300 358 360 320 430 306 C520 288 590 330 680 314 C732 304 770 310 800 320 L800 500 L0 500 Z" fill="#6f7a70" opacity=".22"/>
+  <path d="M0 378 C110 344 190 360 276 382 C370 406 444 372 532 366 C628 360 704 392 800 372 L800 500 L0 500 Z" fill="#4f5b52" opacity=".25"/>
+  <g filter="url(#soft)" opacity=".7">
+    <ellipse cx="270" cy="350" rx="260" ry="22" fill="#eef0e6"/>
+    <ellipse cx="610" cy="390" rx="230" ry="18" fill="#eef0e6"/>
+  </g>
+
+  <!-- plum branch -->
+  <g fill="none" stroke="#2c3029" stroke-linecap="round">
+    <path d="M820 96 C722 108 654 140 604 196 C566 238 538 282 506 332" stroke-width="12"/>
+    <path d="M700 128 C682 174 668 220 664 268" stroke-width="4.4"/>
+    <path d="M640 168 C604 156 572 160 546 176" stroke-width="3.4"/>
+    <path d="M586 220 C560 246 548 276 546 306" stroke-width="2.6"/>
+    <path d="M512 322 C488 334 470 354 464 376" stroke-width="2.2"/>
+    <path d="M760 110 C774 90 792 78 812 74" stroke-width="3"/>
+  </g>
+
+  <!-- blossoms -->
+  <g>
+    <g transform="translate(690 146)">
+      <g fill="#f7f1e4" stroke="#c9c2af" stroke-width=".8">
+        <ellipse cx="0" cy="-15" rx="10" ry="15"/><ellipse cx="14" cy="-5" rx="10" ry="15" transform="rotate(72 14 -5)"/>
+        <ellipse cx="9" cy="12" rx="10" ry="15" transform="rotate(144 9 12)"/><ellipse cx="-9" cy="12" rx="10" ry="15" transform="rotate(216 -9 12)"/>
+        <ellipse cx="-14" cy="-5" rx="10" ry="15" transform="rotate(288 -14 -5)"/>
+      </g>
+      <circle r="4" fill="#a34a39"/><circle cx="1" cy="-3" r="1.2" fill="#e8c9a0"/>
+    </g>
+    <g transform="translate(654 240) scale(.85)">
+      <g fill="#f7f1e4" stroke="#c9c2af" stroke-width=".8">
+        <ellipse cx="0" cy="-15" rx="10" ry="15"/><ellipse cx="14" cy="-5" rx="10" ry="15" transform="rotate(72 14 -5)"/>
+        <ellipse cx="9" cy="12" rx="10" ry="15" transform="rotate(144 9 12)"/><ellipse cx="-9" cy="12" rx="10" ry="15" transform="rotate(216 -9 12)"/>
+        <ellipse cx="-14" cy="-5" rx="10" ry="15" transform="rotate(288 -14 -5)"/>
+      </g>
+      <circle r="4" fill="#a34a39"/>
+    </g>
+    <g transform="translate(570 186) scale(.75)">
+      <g fill="#f7f1e4" stroke="#c9c2af" stroke-width=".8">
+        <ellipse cx="0" cy="-15" rx="10" ry="15"/><ellipse cx="14" cy="-5" rx="10" ry="15" transform="rotate(72 14 -5)"/>
+        <ellipse cx="9" cy="12" rx="10" ry="15" transform="rotate(144 9 12)"/><ellipse cx="-9" cy="12" rx="10" ry="15" transform="rotate(216 -9 12)"/>
+        <ellipse cx="-14" cy="-5" rx="10" ry="15" transform="rotate(288 -14 -5)"/>
+      </g>
+      <circle r="4" fill="#a34a39"/>
+    </g>
+    <g transform="translate(536 300) scale(.9)">
+      <g fill="#f7f1e4" stroke="#c9c2af" stroke-width=".8">
+        <ellipse cx="0" cy="-15" rx="10" ry="15"/><ellipse cx="14" cy="-5" rx="10" ry="15" transform="rotate(72 14 -5)"/>
+        <ellipse cx="9" cy="12" rx="10" ry="15" transform="rotate(144 9 12)"/><ellipse cx="-9" cy="12" rx="10" ry="15" transform="rotate(216 -9 12)"/>
+        <ellipse cx="-14" cy="-5" rx="10" ry="15" transform="rotate(288 -14 -5)"/>
+      </g>
+      <circle r="4" fill="#a34a39"/>
+    </g>
+    <g transform="translate(760 112) scale(.65)">
+      <g fill="#f7f1e4" stroke="#c9c2af" stroke-width=".8">
+        <ellipse cx="0" cy="-15" rx="10" ry="15"/><ellipse cx="14" cy="-5" rx="10" ry="15" transform="rotate(72 14 -5)"/>
+        <ellipse cx="9" cy="12" rx="10" ry="15" transform="rotate(144 9 12)"/><ellipse cx="-9" cy="12" rx="10" ry="15" transform="rotate(216 -9 12)"/>
+        <ellipse cx="-14" cy="-5" rx="10" ry="15" transform="rotate(288 -14 -5)"/>
+      </g>
+      <circle r="4" fill="#a34a39"/>
+    </g>
+  </g>
+  <g fill="#8e9a8d" opacity=".7">
+    <circle cx="650" cy="158" r="2.2"/><circle cx="672" cy="176" r="1.8"/><circle cx="724" cy="118" r="2"/>
+    <circle cx="608" cy="206" r="1.6"/><circle cx="548" cy="264" r="2"/><circle cx="504" cy="348" r="1.8"/>
+  </g>
+
+  <!-- snowflakes -->
+  <g fill="#faf8ef" opacity=".9">
+    <circle cx="120" cy="72" r="2.4"/><circle cx="164" cy="118" r="1.6"/><circle cx="94" cy="186" r="2"/>
+    <circle cx="320" cy="86" r="1.8"/><circle cx="378" cy="142" r="2.2"/><circle cx="448" cy="72" r="1.5"/>
+    <circle cx="514" cy="120" r="2"/><circle cx="80" cy="286" r="1.7"/><circle cx="290" cy="238" r="1.8"/>
+    <circle cx="404" cy="310" r="2.2"/><circle cx="620" cy="330" r="1.6"/><circle cx="716" cy="260" r="2"/>
+    <circle cx="360" cy="206" r="1.4"/><circle cx="186" cy="240" r="1.5"/><circle cx="476" cy="186" r="1.7"/>
+  </g>
+
+  <!-- snowy ground -->
+  <path d="M0 444 C120 428 220 442 320 458 C430 476 540 454 640 446 C710 440 760 448 800 458 L800 500 L0 500 Z" fill="#eef0e6" opacity=".9"/>
+  <path d="M0 444 C120 428 220 442 320 458 C430 476 540 454 640 446 C710 440 760 448 800 458" fill="none" stroke="#b9c0b3" stroke-width="1.2" opacity=".7"/>
+
+  <g transform="translate(92 402)">
+    <rect width="34" height="34" fill="#9d3b2f" opacity=".9"/>
+    <path d="M8 9 h18 M8 15 h18 M8 21 h12 M8 27 h18" stroke="#f4ecdc" stroke-width="2.2" fill="none"/>
+  </g>
+</svg>

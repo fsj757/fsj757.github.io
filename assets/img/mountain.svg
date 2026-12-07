@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="远山叠翠，云海孤亭">
+  <defs>
+    <linearGradient id="msky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f3eddf"/>
+      <stop offset=".7" stop-color="#e7dfcd"/>
+      <stop offset="1" stop-color="#dcd4c0"/>
+    </linearGradient>
+    <linearGradient id="m1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#69786b" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#69786b" stop-opacity=".06"/>
+    </linearGradient>
+    <linearGradient id="m2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4e5f53" stop-opacity=".68"/>
+      <stop offset="1" stop-color="#4e5f53" stop-opacity=".14"/>
+    </linearGradient>
+    <linearGradient id="m3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#303a32" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#303a32" stop-opacity=".42"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+    <filter id="soft2"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="800" height="500" fill="url(#msky)"/>
+  <circle cx="588" cy="132" r="62" fill="#ad5a45" opacity=".5"/>
+  <circle cx="588" cy="132" r="62" fill="none" stroke="#8f4435" stroke-width="1" opacity=".25"/>
+
+  <path d="M-20 330 L90 232 L150 272 L238 172 L318 268 L386 214 L470 300 L552 226 L638 292 L720 218 L820 310 L820 500 L-20 500 Z" fill="url(#m1)" filter="url(#soft2)"/>
+  <g filter="url(#soft)" opacity=".8">
+    <ellipse cx="250" cy="322" rx="240" ry="30" fill="#f5efe2"/>
+    <ellipse cx="596" cy="296" rx="210" ry="24" fill="#f5efe2"/>
+  </g>
+
+  <path d="M-20 390 L100 304 L168 348 L266 254 L352 350 L430 298 L512 372 L610 284 L696 360 L780 306 L820 336 L820 500 L-20 500 Z" fill="url(#m2)"/>
+  <g filter="url(#soft)" opacity=".65">
+    <ellipse cx="430" cy="384" rx="300" ry="26" fill="#f1eadb"/>
+  </g>
+
+  <path d="M-20 462 L120 388 L222 436 L330 362 L430 448 L530 398 L640 456 L744 402 L820 438 L820 500 L-20 500 Z" fill="url(#m3)"/>
+  <path d="M298 398 L430 448 L530 398" fill="none" stroke="#20241f" stroke-width="1" opacity=".25"/>
+
+  <!-- pavilion on the near ridge -->
+  <g transform="translate(474 350)" fill="#1d211c">
+    <path d="M0 26 L54 26 L48 30 L6 30 Z"/>
+    <path d="M5 30 L49 30 L49 66 L5 66 Z" fill="#2b3029"/>
+    <path d="M-10 26 C8 12 46 12 64 26 L58 28 C42 19 12 19 -4 28 Z"/>
+    <path d="M27 12 L27 6" stroke="#1d211c" stroke-width="2"/>
+    <path d="M14 66 L14 38 M40 66 L40 38" stroke="#c9bda6" stroke-width="1" opacity=".5"/>
+  </g>
+  <g fill="none" stroke="#2d332c" stroke-width="1.6" opacity=".5">
+    <path d="M198 182 q7 -7 14 0 q7 -7 14 0"/>
+    <path d="M252 156 q5 -5 10 0 q5 -5 10 0"/>
+    <path d="M168 216 q4 -4 8 0 q4 -4 8 0"/>
+  </g>
+
+  <g transform="translate(674 414)" opacity=".85">
+    <rect width="30" height="30" fill="#9d3b2f"/>
+    <path d="M6 8 h18 M6 14 h18 M6 20 h11 M6 26 h18" stroke="#f2ead9" stroke-width="2" fill="none"/>
+  </g>
+</svg>

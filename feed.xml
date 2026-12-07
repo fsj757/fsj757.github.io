@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>听雨轩 · 云隐客的个人文集</title>
+    <link>https://fsj757.github.io/</link>
+    <description>写山居、茶事、旧巷与读书记，也记下檐前细雨与流年。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Mon, 07 Dec 2026 01:50:04 +0000</lastBuildDate>
+    <atom:link href="https://fsj757.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>听雨</title>
+      <link>https://fsj757.github.io/posts/ting-yu.html</link>
+      <guid isPermaLink="true">https://fsj757.github.io/posts/ting-yu.html</guid>
+      <pubDate>Thu, 18 Jun 2026 00:00:00 +0000</pubDate>
+      <category>散文</category>
+      <description>雨落屋檐，人间忽晚。有些声音不必听清，只要它在，便觉得日子还在原处。</description>
+    </item>
+    <item>
+      <title>山居十日</title>
+      <link>https://fsj757.github.io/posts/shan-ju.html</link>
+      <guid isPermaLink="true">https://fsj757.github.io/posts/shan-ju.html</guid>
+      <pubDate>Sat, 02 May 2026 00:00:00 +0000</pubDate>
+      <category>山居</category>
+      <description>行到水穷处，坐看云起时。山不言语，却把人心里那些嘈杂，一点一点收了去。</description>
+    </item>
+    <item>
+      <title>一盏茶的光阴</title>
+      <link>https://fsj757.github.io/posts/cha-yan.html</link>
+      <guid isPermaLink="true">https://fsj757.github.io/posts/cha-yan.html</guid>
+      <pubDate>Sat, 21 Mar 2026 00:00:00 +0000</pubDate>
+      <category>茶事</category>
+      <description>茶不欺人。你给它多少耐心，它还你多少清甘；你敷衍它，它便苦给你看。</description>
+    </item>
+    <item>
+      <title>雪夜读书</title>
+      <link>https://fsj757.github.io/posts/xue-ye.html</link>
+      <guid isPermaLink="true">https://fsj757.github.io/posts/xue-ye.html</guid>
+      <pubDate>Sun, 07 Dec 2025 00:00:00 +0000</pubDate>
+      <category>读书</category>
+      <description>雪落无声，灯下却有声音。翻一页书，便像推开一扇门，去很远的地方见一个很久不见的人。</description>
+    </item>
+    <item>
+      <title>巷口的桂花</title>
+      <link>https://fsj757.github.io/posts/gui-hua.html</link>
+      <guid isPermaLink="true">https://fsj757.github.io/posts/gui-hua.html</guid>
+      <pubDate>Wed, 15 Oct 2025 00:00:00 +0000</pubDate>
+      <category>故里</category>
+      <description>桂花是不声不响地开的。某天清晨推门，空气忽然甜了，才知道秋天已经站在巷口。</description>
+    </item>
+    <item>
+      <title>江湖夜雨十年灯</title>
+      <link>https://fsj757.github.io/posts/jiang-hu.html</link>
+      <guid isPermaLink="true">https://fsj757.github.io/posts/jiang-hu.html</guid>
+      <pubDate>Sat, 09 Aug 2025 00:00:00 +0000</pubDate>
+      <category>诗话</category>
+      <description>少年时只觉句子漂亮，后来才知道，漂亮的是句子，重的是人生。</description>
+    </item>
+  </channel>
+</rss>
